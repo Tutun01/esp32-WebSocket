@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background: #0f172a;
+                color: #f1f5f9;
+                text-align: center;
+                margin-top: 100px;
+            }
+
+            h1 {
+                font-size: 32px;
+                margin-bottom: 40px;
+                color: #38bdf8;
+                letter-spacing: 1px;
+            }
+
+            .gumb {
+                padding: 15px 30px;
+                margin: 10px;
+                font-size: 18px;
+                border: none;
+                border-radius: 10px;
+                cursor: pointer;
+                transition: 0.3s ease;
+                font-weight: bold;
+            }
+
+            
+            .gumb:first-of-type {
+                background: #22c55e;
+                color: white;
+            }
+
+            .gumb:first-of-type:hover {
+                background: #16a34a;
+                transform: scale(1.05);
+            }
+
+           
+            .gumb:last-of-type {
+                background: #ef4444;
+                color: white;
+            }
+
+            .gumb:last-of-type:hover {
+                background: #dc2626;
+                transform: scale(1.05);
+            }
+        </style>
+    </head>
+    <body>
+        
+        <h1>Primer delovanja ESP32 z WebSocket-om</h1>
+        <button class="gumb">Prižgi LED</button>
+        <button class="gumb">Ugasni LED</button>
+
+    </body>
+</html>
